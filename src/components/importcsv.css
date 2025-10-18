@@ -1,0 +1,10 @@
+.input-csv-file{
+    /* height:fit-content; */
+    display:"inline-block";
+    background-color: #f0f0f0;
+    border:2px solid black;
+}
+.importcsv{
+    margin-top: 3px;
+    /* height:rem; */
+}

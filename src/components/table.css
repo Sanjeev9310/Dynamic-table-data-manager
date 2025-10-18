@@ -1,0 +1,94 @@
+.main-body{
+    width:100vw;
+    height:100vh;
+    /* overflow: hidden; */
+    /* position: relative; */
+}
+.app-name{
+    padding-top: 3rem;
+    text-align: center;
+    font-size: 2rem;
+}
+.main-content{
+    display: flex;
+    margin-top:3rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 1rem;
+}
+.search-bar{
+    width:6rem;
+    height:1.5rem;
+}
+.table-operation{
+    display: flex;
+    /* column-gap:1rem; */
+    justify-content:space-between;
+    align-items: center;
+    width:35rem;
+}
+.search-input{
+    width:7rem;
+}
+.some-action{
+    display: flex;
+    column-gap:0.5rem;
+    /* width:50rem; */
+}
+
+.table{
+    width:35rem;
+    height:25rem;
+}
+.tableData{
+    width:35rem;
+    /* height:auto; */
+    background-color: rgb(137, 195, 246);
+}
+.table-heading{
+    background-color: rgb(86, 86, 234);
+}
+.field{
+    border: 2px solid black;
+}
+.field:hover{
+    background-color: rgb(208, 212, 227);
+    border:rgb(114, 234, 160) solid 2px;
+}
+.delete-row-btn{
+    border:2px solid rgb(246, 88, 88);
+    border-radius: 2px;
+    background-color: rgb(246, 88, 88);
+}
+.edit-input-field{
+    width:fit-content;
+}
+.save-btn{
+  border:2px solid;
+  border-radius: 2px;
+  background-color:#0e80f2;
+  margin-right: 3px;
+}
+.cancel-btn{
+    border:2px solid;
+    border-radius: 2px;
+    background-color: rgb(246, 88, 88);
+}
+.delete-save-btn{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.sort-key{
+    margin-top: 6px;
+    margin-left: 10px;
+    width:1rem;
+    height:1rem;
+}
+.prev-next-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}

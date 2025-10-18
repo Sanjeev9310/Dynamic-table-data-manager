@@ -1,0 +1,26 @@
+.form{
+    top:50%;
+    left:40%;
+    border:2px solid;
+    position: fixed;
+    background-color:white;
+    width:fit-content;
+    height:auto;
+    padding: 2rem;
+    background-color: rgb(109, 196, 239);
+}
+.add-entry{
+    display: flex;
+    row-gap:5px;
+    flex-direction: column;
+}
+input{
+    font-style: none;
+}
+
+.save-row-btn{
+    border:2px solid rgb(33, 129, 237);
+    border-radius:2px;
+    background-color: rgb(33,129,237);
+    width:5rem;
+}
